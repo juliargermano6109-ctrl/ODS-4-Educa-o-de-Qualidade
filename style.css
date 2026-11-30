@@ -1,8 +1,3 @@
-/* ==========================================================
-   Meu Primeiro Site - ODS 4 (Educação de Qualidade)
-   Cor principal: vermelho oficial do ODS 4 (#C5192D)
-   ========================================================== */
-
 :root {
     --vermelho: #C5192D;
     --vermelho-escuro: #9E1424;
@@ -19,7 +14,7 @@
 }
 
 html {
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 7rem;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -44,8 +39,6 @@ img {
 footer h2:first-child {
     margin-top: 0;
 }
-
-/* ---------- Títulos (fonte sem serifa para contrastar com o texto) ---------- */
 
 h1, h2, h3, h4, nav {
     font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -85,8 +78,6 @@ li {
     margin-bottom: 0.4rem;
 }
 
-/* ---------- Cabeçalho ---------- */
-
 header {
     display: grid;
     grid-template-columns: auto 1fr;
@@ -118,8 +109,6 @@ header p {
     font-size: 1rem;
     line-height: 1.5;
 }
-
-/* ---------- Menu fixo ---------- */
 
 nav {
     position: sticky;
@@ -163,7 +152,11 @@ nav a:focus-visible {
     outline-offset: 3px;
 }
 
-/* ---------- Conteúdo ---------- */
+#sobre p,
+#leitura p,
+#leitura ul {
+    max-width: 46rem;
+}
 
 main {
     max-width: var(--largura);
@@ -174,8 +167,6 @@ main {
 main section {
     padding-top: 2.5rem;
 }
-
-/* ---------- Metas: código à esquerda, descrição à direita ---------- */
 
 #metas {
     display: grid;
@@ -198,8 +189,6 @@ main section {
     color: var(--vermelho);
     font-size: 1.35rem;
 }
-
-/* ---------- Educação no Brasil: Avanços e Desafios como blocos ---------- */
 
 .blocos{
     display: grid;
@@ -242,8 +231,6 @@ main section {
     border-top: 0;
 }
 
-/* ---------- Leitura no Brasil: separação entre os tópicos ---------- */
-
 #leitura h3 {
     position: relative;
     margin: 2.25rem 0 0.6rem;
@@ -271,11 +258,21 @@ main section {
     display: none;
 }
 
-/* ---------- Como contribuir: imagem e texto lado a lado ---------- */
+#leitura h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.icone-topico {
+    width: 2rem;
+    height: 2rem;
+    flex-shrink: 0;
+}
 
 .acao {
     display: grid;
-    grid-template-columns: 17rem 1fr;
+    grid-template-columns: 15rem 1fr;
     gap: 2rem;
     align-items: center;
     padding: 2rem 0;
@@ -283,7 +280,7 @@ main section {
 }
 
 .acao:nth-of-type(even) {
-    grid-template-columns: 1fr 17rem;
+    grid-template-columns: 1fr 15rem;
 }
 
 .acao img {
@@ -291,12 +288,18 @@ main section {
     height: auto;
     border: 1px solid var(--linha);
     border-radius: 8px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center 35%;
 }
 
 .acao h3 {
     margin: 0 0 0.75rem;
     color: var(--vermelho);
     font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
 }
 
 .acao p:last-child {
@@ -307,13 +310,9 @@ main section {
     order: 2;
 }
 
-.acao h3 {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
+.acao ul:last-child {
+    margin-bottom: 0;
 }
-
-/* ---------- Links ---------- */
 
 main a {
     color: var(--vermelho-escuro);
@@ -323,8 +322,6 @@ main a:focus-visible {
     outline: 3px solid var(--vermelho);
     outline-offset: 2px;
 }
-
-/* ---------- Rodapé ---------- */
 
 footer {
     margin-top: 2rem;
@@ -374,8 +371,6 @@ footer a.botao-github:focus-visible {
     outline-offset: 3px;
 }
 
-/* ---------- Celular ---------- */
-
 @media (max-width: 34rem) {
     body {
         font-size: 1rem;
@@ -408,15 +403,13 @@ footer a.botao-github:focus-visible {
         gap: 1rem;
     }
 
-   .acao img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    border: 1px solid var(--linha);
-    border-radius: 8px;
-    order: 2;
-    aspect-ratio: 3 / 2;
-}
+      .acao img {
+        width: 100%;
+        max-width: 16rem;
+        margin: 0 auto;
+        aspect-ratio: 3 / 4;
+        order: 2;
+    }
         nav ul {
         flex-wrap: nowrap;
         overflow-x: auto;
@@ -430,8 +423,6 @@ footer a.botao-github:focus-visible {
     scroll-padding-top: 7rem;
 }
 }
-
-/* ---------- Computador ---------- */
 
 @media (min-width: 62rem) {
     body {
