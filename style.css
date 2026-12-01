@@ -154,7 +154,7 @@ nav a:focus-visible {
 
 #sobre p,
 #leitura p,
-#leitura ul {
+#leitura ul{
     max-width: 46rem;
 }
 
@@ -162,6 +162,7 @@ main {
     max-width: var(--largura);
     margin: 0 auto;
     padding: 1rem 1.25rem 2rem;
+    max-width: calc(var(--largura) + 2.5rem);
 }
 
 main section {
@@ -315,6 +316,50 @@ main section {
     margin-bottom: 0;
 }
 
+.reflexao {
+    position: relative;
+    margin-top: 2.5rem;
+    padding: 2.5rem 1.5rem 2rem;
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-top: 5px solid var(--vermelho);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.reflexao::before {
+    content: "\201C";
+    position: absolute;
+    top: -0.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--vermelho);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 6rem;
+    line-height: 1;
+    opacity: 0.2;
+}
+
+.reflexao h3 {
+    position: relative;
+    margin: 0 0 0.75rem;
+    color: var(--vermelho);
+    font-size: 0.95rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.frase-final {
+    position: relative;
+    max-width: 36rem;
+    margin: 0 auto;
+    color: var(--vermelho-escuro);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.35rem, 3.5vw, 1.9rem);
+    font-style: italic;
+    line-height: 1.4;
+}
+
 main a {
     color: var(--vermelho-escuro);
 }
@@ -351,7 +396,7 @@ footer a {
 
 footer a.botao-github {
     display: inline-block;
-    margin: 0.5rem 0 1rem;
+    margin: 0;
     padding: 0.5rem 1.1rem;
     background: #fff;
     border: 1px solid #fff;
@@ -371,6 +416,20 @@ footer a.botao-github:focus-visible {
     outline: 3px solid #fff;
     outline-offset: 3px;
 }
+.rodape-base {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.rodape-base p {
+    margin: 0;
+}
 
 @media (max-width: 34rem) {
     body {
@@ -388,7 +447,7 @@ footer a.botao-github:focus-visible {
     h2 {
         font-size: 1.5rem;
     }
-    
+
         nav ul {
         flex-wrap: nowrap;
         overflow-x: auto;
