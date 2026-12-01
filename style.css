@@ -349,6 +349,36 @@ main section {
     text-transform: uppercase;
 }
 
+.qrcode-card {
+    max-width: 24rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-top: 5px solid var(--vermelho);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.qrcode-card h2 {
+    font-size: 1.4rem;
+}
+
+.qrcode-card p {
+    margin-bottom: 1rem;
+}
+
+.qrcode-card img {
+    display: block;
+    width: 10rem;
+    height: auto;
+    margin: 0 auto;
+    padding: 0.5rem;
+    background: #fff;
+    border: 1px solid var(--linha);
+    border-radius: 6px;
+}
+
 .frase-final {
     position: relative;
     max-width: 36rem;
